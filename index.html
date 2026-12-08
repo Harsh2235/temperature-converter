@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Convert temperatures between Celsius, Fahrenheit and Kelvin with TempFlow.">
+    <title>TempFlow | Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">TEMP<span>°</span>FLOW</a>
+        <p>Smart Temperature Converter</p>
+    </header>
+
+    <main class="container">
+
+        <section class="converter-card">
+
+            <div class="heading">
+                <span class="tag">TEMPERATURE TOOL</span>
+                <h1>Convert with <span>precision.</span></h1>
+                <p>Convert temperatures between Celsius, Fahrenheit and Kelvin instantly.</p>
+            </div>
+
+            <div class="input-group">
+                <label for="temperature">Enter Temperature</label>
+                <input
+                    type="text"
+                    id="temperature"
+                    inputmode="decimal"
+                    placeholder="Enter a value e.g. 25"
+                    autocomplete="off"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="unit">Select Input Unit</label>
+                <select id="unit">
+                    <option value="celsius">Celsius (°C)</option>
+                    <option value="fahrenheit">Fahrenheit (°F)</option>
+                    <option value="kelvin">Kelvin (K)</option>
+                </select>
+            </div>
+
+            <button id="convertBtn" type="button">
+                Convert Temperature →
+            </button>
+
+            <p id="errorMessage" class="error-message" role="alert" aria-live="polite"></p>
+
+            <div class="results" id="results" aria-live="polite" hidden>
+
+                <h2>Conversion Results</h2>
+
+                <div class="result-box">
+                    <div>
+                        <span class="unit-label">CELSIUS</span>
+                        <h3 id="celsiusResult">--</h3>
+                    </div>
+                    <span class="unit-symbol">°C</span>
+                </div>
+
+                <div class="result-box">
+                    <div>
+                        <span class="unit-label">FAHRENHEIT</span>
+                        <h3 id="fahrenheitResult">--</h3>
+                    </div>
+                    <span class="unit-symbol">°F</span>
+                </div>
+
+                <div class="result-box">
+                    <div>
+                        <span class="unit-label">KELVIN</span>
+                        <h3 id="kelvinResult">--</h3>
+                    </div>
+                    <span class="unit-symbol">K</span>
+                </div>
+
+            </div>
+
+            <p class="note">Note: Temperatures below absolute zero are not physically valid.</p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 TempFlow. Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
